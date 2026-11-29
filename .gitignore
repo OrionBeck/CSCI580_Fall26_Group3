@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/
+*.ubyte
+*.ubyte.gz
+.DS_Store
+Thumbs.db
+.vscode/
